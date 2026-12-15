@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One Cat Per Room / 한 방에 한 마리 / ひと部屋に いっぴき / 一房一貓</title>
+<style>body{margin:0;background:#f8f5f2;color:#252322;font:16px/1.75 -apple-system,"Apple SD Gothic Neo","Hiragino Sans","PingFang TC",sans-serif}
+main{max-width:680px;margin:0 auto;padding:24px 20px 60px}nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}
+nav a{padding:4px 12px;border:1.5px solid #252322;border-radius:999px;color:#252322;text-decoration:none;font-weight:700;font-size:13px}
+nav a.on{background:#252322;color:#f8f5f2}section{display:none}section.on{display:block}h1{font-size:22px;line-height:1.4;margin:0 0 4px}
+h2{font-size:17px;margin:24px 0 4px}p{margin:4px 0}small{color:#77706a}a{color:#b72d27}.go{display:inline-block;margin:18px 0 8px;padding:12px 22px;border-radius:999px;background:#252322;color:#f8f5f2;text-decoration:none;font-weight:700}
+.links{display:flex;gap:14px;margin-top:12px}footer{margin-top:40px;font-size:13px;color:#77706a}</style>
+</head>
+<body><main>
+<nav><a href="#en">English</a><a href="#ja">日本語</a><a href="#ko">한국어</a><a href="#zh-Hant">繁體中文</a><a href="#es">Español</a><a href="#pt">Português</a><a href="#fr">Français</a><a href="#de">Deutsch</a></nav>
+<section id="en" lang="en"><h1>One Cat Per Room</h1><p>Logic puzzles on Cat Island. One cat per row, per column and per room.</p><a class="go" href="https://apps.apple.com/app/id6845968803">View on the App Store</a><div class="links"><a href="support.html#en">Support</a><a href="privacy.html#en">Privacy Policy</a></div></section>
+<section id="ja" lang="ja"><h1>ひと部屋に いっぴき</h1><p>ねこの島のロジックパズル。たて、よこ、部屋ごとに、ねこは1ぴき。</p><a class="go" href="https://apps.apple.com/app/id6845968803">App Store で見る</a><div class="links"><a href="support.html#ja">サポート</a><a href="privacy.html#ja">プライバシーポリシー</a></div></section>
+<section id="ko" lang="ko"><h1>한 방에 한 마리</h1><p>고양이 섬의 논리 퍼즐. 가로줄, 세로줄, 방마다 고양이 한 마리.</p><a class="go" href="https://apps.apple.com/app/id6845968803">App Store에서 보기</a><div class="links"><a href="support.html#ko">지원</a><a href="privacy.html#ko">개인정보 처리방침</a></div></section>
+<section id="zh-Hant" lang="zh-Hant"><h1>一房一貓</h1><p>貓島上的邏輯謎題。每一橫排、每一直排、每個房間都只有一隻貓。</p><a class="go" href="https://apps.apple.com/app/id6845968803">在 App Store 查看</a><div class="links"><a href="support.html#zh-Hant">支援</a><a href="privacy.html#zh-Hant">隱私權政策</a></div></section>
+<section id="es" lang="es"><h1>Un gato, un cuarto</h1><p>Puzles de lógica en Isla Gato. Un gato por fila, por columna y por cuarto.</p><a class="go" href="https://apps.apple.com/app/id6845968803">Ver en el App Store</a><div class="links"><a href="support.html#es">Soporte</a><a href="privacy.html#es">Política de privacidad</a></div></section>
+<section id="pt" lang="pt"><h1>Um gato por quarto</h1><p>Quebra-cabeças lógicos na Ilha dos Gatos. Um gato por linha, por coluna e por quarto.</p><a class="go" href="https://apps.apple.com/app/id6845968803">Ver na App Store</a><div class="links"><a href="support.html#pt">Suporte</a><a href="privacy.html#pt">Política de Privacidade</a></div></section>
+<section id="fr" lang="fr"><h1>Un chat par pièce</h1><p>Casse-tête logiques sur l’Île aux chats. Un chat par rangée, par colonne et par pièce.</p><a class="go" href="https://apps.apple.com/app/id6845968803">Voir sur l’App Store</a><div class="links"><a href="support.html#fr">Assistance</a><a href="privacy.html#fr">Confidentialité</a></div></section>
+<section id="de" lang="de"><h1>Eine Katze pro Zimmer</h1><p>Logikrätsel auf der Katzeninsel. Eine Katze pro Reihe, pro Spalte und pro Zimmer.</p><a class="go" href="https://apps.apple.com/app/id6845968803">Im App Store ansehen</a><div class="links"><a href="support.html#de">Support</a><a href="privacy.html#de">Datenschutz</a></div></section>
+
+<footer>© 2027 moneoneapp@gmail.com</footer>
+</main>
+<script>(function(){var L=['en','ja','ko','zh-Hant','es','pt','fr','de'],ls=(navigator.languages||[navigator.language||'en']).map(function(x){return x.toLowerCase()}),q=location.hash.slice(1),pick='en';
+if(L.indexOf(q)>=0)pick=q;else for(var i=0;i<ls.length;i++){var l=ls[i];if(/^zh/.test(l)){pick='zh-Hant';break}var b=l.split('-')[0];if(L.indexOf(b)>=0){pick=b;break}}
+function show(c){document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===c)});document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+c)});document.documentElement.lang=c}
+show(pick);window.addEventListener('hashchange',function(){var c=location.hash.slice(1);if(L.indexOf(c)>=0)show(c)})})()</script>
+</body>
+</html>
